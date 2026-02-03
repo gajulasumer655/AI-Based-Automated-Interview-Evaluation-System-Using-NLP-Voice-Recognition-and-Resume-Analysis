@@ -1,0 +1,20 @@
+project_id = "glybuikoukjprmbwdbup"
+
+[functions.send-welcome-email]
+verify_jwt = false
+
+[functions.evaluate-answer]
+enabled = true
+verify_jwt = false
+
+[functions.generate-suggestions]
+enabled = true
+verify_jwt = false
+
+[functions.generate-pdf-report]
+enabled = true
+verify_jwt = true
+
+[functions.send-report-email]
+enabled = true
+verify_jwt = false
